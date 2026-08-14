@@ -1,0 +1,67 @@
+GIT — PRINCIPAIS COMANDOS
+
+git init                  = Inicia o Git na pasta atual
+
+git clone URL             = Baixa/clona um repositório do GitHub
+
+git status                = Mostra a situação atual dos arquivos
+
+git branch                = Mostra as branches locais
+
+git branch -a             = Mostra todas as branches (locais e remotas)
+
+git branch nome           = Cria uma nova branch
+
+git switch nome           = Troca para outra branch
+
+git switch -c nome        = Cria uma branch e já entra nela
+
+git pull                  = Baixa as alterações do GitHub
+
+git add .                 = Adiciona todas as alterações para o próximo commit
+
+git add arquivo           = Adiciona apenas um arquivo para o próximo commit
+
+git commit -m "mensagem"  = Salva as alterações no histórico local
+
+git push                  = Envia os commits para o GitHub
+
+git push -u origin nome   = Envia uma nova branch para o GitHub
+
+git log                   = Mostra o histórico de commits
+
+git log --oneline         = Mostra o histórico de forma resumida
+
+git diff                  = Mostra o que foi alterado nos arquivos
+
+git restore arquivo       = Desfaz alterações de um arquivo ainda não commitadas
+
+git restore .             = Desfaz todas as alterações ainda não commitadas
+
+git remote -v             = Mostra os repositórios remotos conectados
+
+git merge nome             = Junta outra branch na branch atual
+
+git branch -d nome        = Exclui uma branch local
+
+
+FLUXO MAIS COMUM:
+
+git status
+git add .
+git commit -m "Descrição da alteração"
+git push
+
+
+PARA COMEÇAR UMA NOVA BRANCH:
+
+git pull
+git switch -c minha-branch
+
+
+PARA VER E TROCAR DE BRANCH:
+
+git branch -a
+git switch nome-da-branch
+
+
